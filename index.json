@@ -1,0 +1,77 @@
+{
+  "schema": "dsh-local-plugin-index",
+  "schemaVersion": 1,
+  "title": {
+    "zh": "本地 DSH 插件索引",
+    "en": "Local DSH plugin index"
+  },
+  "description": {
+    "zh": "当前工作区中本地开发的 DSH 插件与预设清单。路径相对于本索引文件；source.type 为 local，表示这些包尚未发布到 npm 或在线 Git 仓库。",
+    "en": "Local DSH plugins and presets in this workspace. Paths are relative to this index file; source.type is local because these packages are not yet published to npm or an online Git repository."
+  },
+  "plugins": [
+    {
+      "name": "dsh-programming-preset",
+      "version": "1.0.0",
+      "kind": "agent-preset",
+      "title": {
+        "zh": "编程模式",
+        "en": "Programming Mode"
+      },
+      "description": {
+        "zh": "基于标准模式精简的编程专用预设，专注软件设计、实现、调试、测试与维护。保留编码工具链、技能加载、项目指令、子代理与工作流，移除与编程无关的日程、持久目标、文档/演示交付及 DSH 运行时和插件管理能力。",
+        "en": "A programming-focused agent preset derived from Standard, for software design, implementation, debugging, testing, and maintenance. It keeps the coding toolchain, skill loading, project instructions, subagents, and workflows, while removing scheduling, persistent goals, document/presentation delivery, and DSH runtime and plugin management."
+      },
+      "keywords": [
+        "编程模式",
+        "coding",
+        "programming",
+        "software-engineering",
+        "agent-preset"
+      ],
+      "private": true,
+      "source": {
+        "type": "local",
+        "path": "./dsh-programming-preset"
+      },
+      "manifest": "./dsh-programming-preset/package.json",
+      "patch": "./dsh-programming-preset/cordis.patch.yml",
+      "engines": {
+        "dsh": "^0.3.0-rc.4"
+      }
+    },
+    {
+      "name": "dsh-wl-session-delete",
+      "version": "1.0.0",
+      "kind": "plugin",
+      "title": {
+        "zh": "会话删除",
+        "en": "Session delete"
+      },
+      "description": {
+        "zh": "在侧栏每个会话的更多操作菜单中、归档会话下方新增删除会话。点击后先确认，再停止该会话仍在运行的工作、按需安全关闭活动中的 Agent，永久删除该会话自己的文件，并从工作区登记、置顶及归档集合中移除。只删除所选会话，不级联删除分叉或子会话，也不删除附件。仅支持默认 JSONL 会话存储，不注册模型可调用的工具。",
+        "en": "Adds a Delete session action beneath Archive session in each Session's more menu. It asks for confirmation, stops work still running in the selected session, closes its live agent safely when needed, permanently deletes the session's own files, and removes the session from Workspaces, pins, and the archive set. Only the selected session is removed; forked or child Sessions and attachments are kept. Requires the default JSONL session store; no model-facing tool is registered."
+      },
+      "keywords": [
+        "会话删除",
+        "session",
+        "delete",
+        "conversation",
+        "workspace",
+        "ui"
+      ],
+      "private": true,
+      "source": {
+        "type": "local",
+        "path": "./dsh-wl-session-delete"
+      },
+      "manifest": "./dsh-wl-session-delete/package.json",
+      "patch": "./dsh-wl-session-delete/cordis.patch.yml",
+      "readme": "./dsh-wl-session-delete/README.md",
+      "icon": "./dsh-wl-session-delete/icon.svg",
+      "engines": {
+        "dsh": "^0.3.0-rc.4"
+      }
+    }
+  ]
+}
