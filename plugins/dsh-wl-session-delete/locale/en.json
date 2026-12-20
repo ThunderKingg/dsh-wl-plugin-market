@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds a Delete session action beneath Archive session in each Session's more menu. It asks for confirmation, stops work still running in the selected session, closes its live agent safely when needed, permanently deletes the session's own files, and removes the session from Workspaces, pins, and the archive set. Only the selected session is removed; forked or child Sessions and attachments are kept. Requires the default JSONL session store; no model-facing tool is registered."
+  }
+}

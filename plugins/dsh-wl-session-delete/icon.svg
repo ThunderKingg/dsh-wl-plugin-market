@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wl-session-delete-trash" x1="18" y1="8" x2="18" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F28B82" />
+      <stop offset="1" stop-color="#D64F4B" />
+    </linearGradient>
+  </defs>
+  <path d="M14.25 12V9.9C14.25 8.72 15.16 7.9 16.35 7.9H19.65C20.84 7.9 21.75 8.72 21.75 9.9V12" stroke="url(#wl-session-delete-trash)" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M8.3 12.25H27.7" stroke="url(#wl-session-delete-trash)" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M10.55 12.9L11.65 26.75C11.78 28.22 12.8 29.1 14.22 29.1H21.78C23.2 29.1 24.22 28.22 24.35 26.75L25.45 12.9" fill="url(#wl-session-delete-trash)" fill-opacity="0.16" stroke="url(#wl-session-delete-trash)" stroke-width="2.2" stroke-linejoin="round" />
+  <path d="M15.15 16.1L15.5 24.75M20.85 16.1L20.5 24.75" stroke="url(#wl-session-delete-trash)" stroke-width="2" stroke-linecap="round" />
+</svg>

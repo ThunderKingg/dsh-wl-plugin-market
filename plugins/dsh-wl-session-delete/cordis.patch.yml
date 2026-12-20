@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-wl-session-delete
+      name: dsh-wl-session-delete
+      config: {}
