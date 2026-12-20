@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "description": "需要持续关注的第三方插件上游。这里的 name 必须与 index.json 中的插件包名一致。",
+  "plugins": [
+    {
+      "name": "@ebony-vinyl/dsh-our-free-model",
+      "ownership": "third-party",
+      "repository": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "ref": "main"
+    }
+  ]
+}

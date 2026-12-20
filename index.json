@@ -5,8 +5,8 @@
     "en": "ThunderKingg's DSH Plugin Market"
   },
   "description": {
-    "zh": "ThunderKingg 开发的 DeepSeek Harness 插件与预设。",
-    "en": "DeepSeek Harness plugins and presets by ThunderKingg."
+    "zh": "ThunderKingg 自研及其精选的第三方 DeepSeek Harness 插件与预设。",
+    "en": "DeepSeek Harness plugins and presets by ThunderKingg and a curated selection of third-party plugins."
   },
   "metadata": {
     "categories": {
@@ -20,6 +20,26 @@
         "title": {
           "zh": "会话管理",
           "en": "Session management"
+        }
+      },
+      "models": {
+        "title": {
+          "zh": "模型与渠道",
+          "en": "Models and providers"
+        }
+      }
+    },
+    "labels": {
+      "own": {
+        "title": {
+          "zh": "自研",
+          "en": "Owned"
+        }
+      },
+      "third-party": {
+        "title": {
+          "zh": "第三方",
+          "en": "Third-party"
         }
       }
     }
@@ -42,6 +62,9 @@
       },
       "metadata": {
         "category": "agent-presets",
+        "labels": [
+          "own"
+        ],
         "keywords": [
           "编程模式",
           "coding",
@@ -84,6 +107,9 @@
       },
       "metadata": {
         "category": "session-management",
+        "labels": [
+          "own"
+        ],
         "keywords": [
           "会话删除",
           "session",
@@ -105,6 +131,48 @@
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@ebony-vinyl/dsh-our-free-model",
+      "title": {
+        "zh": "Our Free Model（OFM）",
+        "en": "Our Free Model (OFM)"
+      },
+      "description": {
+        "zh": "在 DSH 中使用免费模型，管理账号渠道，查看模型用量。",
+        "en": "Use free models in DSH, manage provider accounts and track model usage."
+      },
+      "author": "Ebony-Vinyl",
+      "homepage": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "repository": {
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+      },
+      "metadata": {
+        "category": "models",
+        "labels": [
+          "third-party"
+        ],
+        "keywords": [
+          "OFM",
+          "免费模型",
+          "dsh",
+          "dsh-plugin",
+          "free-model",
+          "llm-provider"
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.1.5",
+          "publishTimestamp": 1797662767,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1"
           }
         }
       ]
